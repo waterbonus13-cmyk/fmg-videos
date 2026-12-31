@@ -1,0 +1,2 @@
+Human model and motions: Microsoft Rocketbox (MIT License, Copyright (c) 2020 Microsoft)
+https://github.com/microsoft/Microsoft-Rocketbox
