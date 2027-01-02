@@ -1,0 +1,6 @@
+Human model and motions: Microsoft Rocketbox (MIT License, Copyright (c) 2020 Microsoft)
+https://github.com/microsoft/Microsoft-Rocketbox
+
+Car model: "Car Concept" from Khronos glTF Sample Assets (CC BY 4.0; based on a CC0 model by Unity Fan).
+Khronos logos were removed.
+https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
